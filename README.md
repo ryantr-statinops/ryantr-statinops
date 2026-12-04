@@ -65,18 +65,22 @@ Currently focused on backend engineering, data infrastructure, automation, and q
 
   **Quant & Market Infrastructure**
 
+  - [**Real-Time Market Data & L2 Order Book Platform (TensoriAlpha)**](https://github.com/ryantr-statinops/tensorialpha-data-platform)
   - [**Multi-Asset Factors Backtesting Engine**](https://github.com/ryantr-statinops/factorsbt)
   - [**Multi-Market Equity Research Terminal**](https://github.com/ryantr-statinops/lattice-terminal)
   - [**Fundamental Stock & Sector Ranking Lab**](https://github.com/ryantr-statinops/fundamental-ranking-lab)
 
   **AI, Reinforcement Learning & Trading Agents**
 
+  - [**Nonlinear Factor Discovery & Conditional Alpha Engine (NeuralFactor)**](https://github.com/ryantr-statinops/neuralfactors)
   - [**Autonomous Trading Policy LLM**](https://github.com/ryantr-statinops/qlab_policy)
   - [**US100 Reinforcement Learning Portfolio Stage Manager**](https://github.com/ryantr-statinops/indexpilot-us100)
   - [**Alpha Strategy Research & Trading Agent**](https://github.com/ryantr-statinops/Alpha_Stratergy_Agent)
 
   **Systems, Automation & Developer Tools**
 
+  - [**Distributed DAG Workflow Execution Platform (Flowforge)**](https://github.com/ryantr-statinops/Flowforge)
+  - [**Coding-Agent CLI & TUI Session Manager (Agent Session Deck)**](https://github.com/ryantr-statinops/agent-sessions-deck)
   - [**Real-Time System & Kernel Monitoring**](https://github.com/ryantr-statinops/Orbit-System-Manager)
   - [**Automated Data Reporting SDK (VisuaSlide)**](https://github.com/ryantr-statinops/VisuaSlide)
   - [**Local News Monitoring Dashboard**](https://github.com/ryantr-statinops/ScrawlNews)
