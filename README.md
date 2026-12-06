@@ -9,11 +9,10 @@
 
 <h2 style="border-bottom:none">About Me</h2>
 
-Statistics student building backend systems, data workflows, and practical AI applications. I enjoy turning real-world problems into simple, reliable, and useful software.
+I build backend systems, power-user developer tools, and practical AI applications — turning complex workflows into clean, reliable products.
 
 Currently focused on backend engineering, data infrastructure, automation, and quantitative applications.
 
-- **Background:** B.Sc. in Statistics.
 - **Building:** Open-source tools, automation systems, data workflows, and practical products.
 - **Interests:** Systems design, data infrastructure, algorithmic trading, and quantitative applications.
 
