@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="336" viewBox="0 0 800 336" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="334" viewBox="0 0 800 334" role="img" aria-labelledby="title desc">
   <title id="title">GitHub contribution calendar</title>
-  <desc id="desc">180 days from 2026-06-28 to 2026-12-24, with daily contribution counts and streak statistics.</desc>
+  <desc id="desc">180 days from 2026-06-29 to 2026-12-25, with daily contribution counts and streak statistics.</desc>
   <style>
     svg { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; --fg: #24292f; --muted: #57606a; --line: #d0d7de; }
     text { fill: var(--fg); }
@@ -25,9 +25,8 @@
     }
   </style>
   <text x="20" y="23" class="heading">Contributions · Last 180 days</text>
-  <text x="20" y="42" class="muted">28 Jun 2026 – 24 Dec 2026</text>
-  <g transform="translate(141.58 68.90) scale(1.2248)">
-    <g class="level-1" data-date="2026-06-28"><title>2026-06-28 · 12 contributions</title><polygon points="-12,-0.785 6,4.038 6,10.038 -12,5.215" class="side-a"/><polygon points="6,4.038 18,0.823 18,6.823 6,10.038" class="side-b"/><polygon points="0,-4.000 18,0.823 6,4.038 -12,-0.785"/></g>
+  <text x="20" y="42" class="muted">29 Jun 2026 – 25 Dec 2026</text>
+  <g transform="translate(141.58 64.91) scale(1.2248)">
     <g class="level-0" data-date="2026-06-29"><title>2026-06-29 · 0 contributions</title><polygon points="-26,6.967 -8,11.790 -8,13.790 -26,8.967" class="side-a"/><polygon points="-8,11.790 4,8.574 4,10.574 -8,13.790" class="side-b"/><polygon points="-14,3.751 4,8.574 -8,11.790 -26,6.967"/></g>
     <g class="level-0" data-date="2026-06-30"><title>2026-06-30 · 0 contributions</title><polygon points="-40,10.718 -22,15.541 -22,17.541 -40,12.718" class="side-a"/><polygon points="-22,15.541 -10,12.326 -10,14.326 -22,17.541" class="side-b"/><polygon points="-28,7.503 -10,12.326 -22,15.541 -40,10.718"/></g>
     <g class="level-1" data-date="2026-07-01"><title>2026-07-01 · 37 contributions</title><polygon points="-54,2.469 -36,7.292 -36,21.292 -54,16.469" class="side-a"/><polygon points="-36,7.292 -24,4.077 -24,18.077 -36,21.292" class="side-b"/><polygon points="-42,-0.746 -24,4.077 -36,7.292 -54,2.469"/></g>
@@ -206,11 +205,12 @@
     <g class="level-1" data-date="2026-12-21"><title>2026-12-21 · 3 contributions</title><polygon points="474,139.941 492,144.764 492,147.764 474,142.941" class="side-a"/><polygon points="492,144.764 504,141.549 504,144.549 492,147.764" class="side-b"/><polygon points="486,136.726 504,141.549 492,144.764 474,139.941"/></g>
     <g class="level-3" data-date="2026-12-22"><title>2026-12-22 · 97 contributions</title><polygon points="460,113.693 478,118.516 478,151.516 460,146.693" class="side-a"/><polygon points="478,118.516 490,115.300 490,148.300 478,151.516" class="side-b"/><polygon points="472,110.477 490,115.300 478,118.516 460,113.693"/></g>
     <g class="level-2" data-date="2026-12-23"><title>2026-12-23 · 46 contributions</title><polygon points="446,133.444 464,138.267 464,155.267 446,150.444" class="side-a"/><polygon points="464,138.267 476,135.052 476,152.052 464,155.267" class="side-b"/><polygon points="458,130.228 476,135.052 464,138.267 446,133.444"/></g>
-    <g class="level-2" data-date="2026-12-24"><title>2026-12-24 · 47 contributions</title><polygon points="432,137.195 450,142.018 450,159.018 432,154.195" class="side-a"/><polygon points="450,142.018 462,138.803 462,155.803 450,159.018" class="side-b"/><polygon points="444,133.980 462,138.803 450,142.018 432,137.195"/></g>
+    <g class="level-3" data-date="2026-12-24"><title>2026-12-24 · 94 contributions</title><polygon points="432,122.195 450,127.018 450,159.018 432,154.195" class="side-a"/><polygon points="450,127.018 462,123.803 462,155.803 450,159.018" class="side-b"/><polygon points="444,118.980 462,123.803 450,127.018 432,122.195"/></g>
+    <g class="level-2" data-date="2026-12-25"><title>2026-12-25 · 61 contributions</title><polygon points="418,135.946 436,140.770 436,162.770 418,157.946" class="side-a"/><polygon points="436,140.770 448,137.554 448,159.554 436,162.770" class="side-b"/><polygon points="430,132.731 448,137.554 436,140.770 418,135.946"/></g>
   </g>
-  <path d="M20 286 H780" class="divider"/>
-  <text x="20" y="302" class="muted">Current streak</text><text x="20" y="322" class="value">85 days</text>
-  <text x="210" y="302" class="muted">Best streak</text><text x="210" y="322" class="value">85 days</text>
-  <text x="400" y="302" class="muted">Most in a day</text><text x="400" y="322" class="value">150</text>
-  <text x="590" y="302" class="muted">Daily average</text><text x="590" y="322" class="value">37.67</text>
+  <path d="M20 284 H780" class="divider"/>
+  <text x="20" y="300" class="muted">Current streak</text><text x="20" y="320" class="value">86 days</text>
+  <text x="210" y="300" class="muted">Best streak</text><text x="210" y="320" class="value">86 days</text>
+  <text x="400" y="300" class="muted">Most in a day</text><text x="400" y="320" class="value">150</text>
+  <text x="590" y="300" class="muted">Daily average</text><text x="590" y="320" class="value">38.20</text>
 </svg>
